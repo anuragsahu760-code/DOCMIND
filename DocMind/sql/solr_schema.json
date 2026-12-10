@@ -1,0 +1,17 @@
+{
+  "field_types": [
+    {
+      "name": "docmind_vector_768",
+      "class": "solr.DenseVectorField",
+      "vectorDimension": 768,
+      "similarityFunction": "cosine",
+      "knnAlgorithm": "hnsw"
+    }
+  ],
+  "fields": [
+    {"name": "filename", "type": "string", "stored": true, "indexed": true},
+    {"name": "content", "type": "text_general", "stored": true, "indexed": true},
+    {"name": "chunk_index", "type": "pint", "stored": true, "indexed": true},
+    {"name": "embedding", "type": "docmind_vector_768", "stored": true, "indexed": true}
+  ]
+}
