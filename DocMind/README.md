@@ -127,10 +127,6 @@ The question is searched in two ways. Solr BM25 finds chunks that contain matchi
 
 `pip install -r requirements.txt`
 
-## Author
-
-Add your name and portfolio links here.
-
 ## Acknowledgements
 
 Apache Solr, ChromaDB, Ollama, FastAPI, and Streamlit.
